@@ -42,8 +42,8 @@
 ## Root cause: 5 Whys on T1
 1. **Why do remote customers struggle to get documents to us?** Files arrive in formats the dealership can't open (e.g. iPhone vs Android formats), photos of licences are blurred or have glare, and some customers don't know how to send them. Fixing it can mean chasing the IT team.
 2. **Why don't we find out until later?** The BM only discovers the problem when opening the email attachment, after the customer thinks they're done, so the BM has to call them back.
-3. **Why only when the attachment is opened?** *(draft)* Email doesn't check anything when the customer sends it: not the file type, readability, or whether every required document is there.
-4. **Why are documents collected by email?** *(draft)* There is no dedicated, structured way for remote customers to submit documents to the dealership, so email is the default.
-5. **Why is there no structured channel?** *(draft)* The process was designed around customers being in the dealership (paper folder, scanning in the office). Remote deals rely on ad hoc workarounds.
+3. **Why only when the attachment is opened?** Email doesn't check anything when the customer sends it: not the file type, readability, or whether every required document is there.
+4. **Why are documents collected by email?** There is no dedicated, structured way for remote customers to submit documents to the dealership, so email is the default.
+5. **Why is there no structured channel?** The process was designed around customers being in the dealership (paper folder, scanning in the office). Remote deals rely on ad hoc workarounds.
 
-**Root cause (draft):** The process has no structured channel for remote customers to submit documents, with instant checks at the moment of sending. Problems are found late, by the BM, instead of immediately, by the customer.
+**Root cause (validated by author):** The process has no structured channel for remote customers to submit documents, with instant checks at the moment of sending. Problems are found late, by the BM, instead of immediately, by the customer.

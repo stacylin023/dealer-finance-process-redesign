@@ -9,8 +9,8 @@ A business analysis portfolio project by Stacy. It maps how a dealer-submitted c
 |---|---|---|
 | 1 | [Scope and stakeholders](01-scope-and-stakeholders.md) | Done |
 | 2 | [Current-state swimlane map](02-current-state-map.md) | Done |
-| 3 | Pain point analysis | In progress |
-| 4 | Future-state map | Not started |
+| 3 | [Pain point analysis](03-pain-point-analysis.md) | Done |
+| 4 | Future-state map | In progress |
 | 5 | User stories and acceptance criteria | Not started |
 | — | [Decision and assumption log](decision-log.md) | Ongoing |
 
