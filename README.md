@@ -82,7 +82,7 @@ Time from document request to complete pack · % of uploads passing checks first
 | — | Decision and assumption log | [Decision log](decision-log.md) |
 
 ## Limitations and next steps
-- The current state reflects my experience from 2024–25; Angle's process and systems may have changed.
+- The current state reflects my experience from 2022–26; Angle's process and systems may have changed.
 - Steps inside Angle Finance are inferred from the dealer's side and marked as assumptions.
 - Pain point scores are expert judgement, not measured data. Next step: validate with other Business Managers and Angle's BDM, credit and settlements teams, then usability-test the hub with older customers.
 
