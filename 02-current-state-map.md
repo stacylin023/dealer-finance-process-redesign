@@ -1,6 +1,6 @@
 # Stage 2: Current-State Process Map
 
-> **Status:** Happy path validated by the author (subject-matter expert). Exception paths to follow. Based on the author's experience as a dealership Business Manager, 2024–25. Steps inside Angle Finance are assumptions (dashed boxes on the map).
+> **Status:** Happy path and exception paths validated by the author (subject-matter expert). Based on the author's experience as a dealership Business Manager, 2024–25. Steps inside Angle Finance are assumptions (dashed boxes on the map).
 
 ![Current-state swimlane map](diagrams/current-state-swimlane.png)
 
@@ -15,6 +15,7 @@
 | Diamond with × | Exclusive decision: one path is taken |
 | Diamond with + | Parallel split/join: paths happen at the same time |
 | Dashed box | Assumed step inside Angle Finance |
+| Red E1–E4 | Point where an exception path starts (see below) |
 
 ## Happy-path steps
 | # | Phase | Lane | Step | System |
@@ -56,3 +57,12 @@ Vehicle price $50,000, initial deposit $1,000, amount financed $25,000. The cust
 ## Notes from validation
 - All documents are signed before the customer collects the vehicle, so there is nothing to chase afterwards. About 9 in 10 settlements go through without chasing paperwork.
 - The settlement pack is uploaded after the customer has left.
+
+## Exception paths (alternate flows)
+| # | Trigger | What happens | How the dealer finds out | Impact |
+|---|---|---|---|---|
+| E1a | Application referred: credit has questions | Credit calls the BM's direct line, or leaves a comment or phone number in the portal. BM answers and pushes the application back to credit. May loop more than once. Rejoins the happy path at POI once approved. | Refreshing the portal (unless credit happens to call) | Delay of hours to days; BM time spent checking the portal |
+| E1b | Application declined | BM looks for an alternative, e.g. a third-party broker if the dealership has one. If none works: tell the customer, collect bank details, accounts refund the deposit. **Ends: deal lost.** | Portal comment or call from credit | Lost sale, lost finance and insurance income |
+| E2 | Documents missing or unreadable (e.g. phone customer emails payslips in a format that won't open) | BM calls the customer (often no answer), leaves voicemail (often not listened to), emails and waits, repeats. May ask the customer to come in for help, which is hard if they live far away or work. | BM opens the attachment and finds it won't open | Days of delay; customer frustration; risk the customer finances with their bank (which can auto-approve from banking history) or cancels the deal |
+| E3 | Verified income (POI) lower than keyed | BM takes the application out of approved status, updates the figures to match, and pushes it back for approval. If the system is down, it can drop into referral, which blocks document generation. | POI comment in the portal | Delay; if delivery is on a weekend, the deal stalls until Monday because the lender works weekdays only |
+| E4 | Settlement pack rejected (missed scan page, pages out of order, unreadable, signature doesn't match licence) | BM pulls the paperwork, rescans all pages in order. If a signature is wrong, the customer must re-sign, which may mean coming back in after they already have the car. | Settlements rejection in the portal | Funds to the dealer are delayed; re-contacting a customer who has already taken delivery |
