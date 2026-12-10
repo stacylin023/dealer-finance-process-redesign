@@ -2,7 +2,7 @@
 
 **A business analysis case study by Stacy** · Process mapping · Pain point analysis · Future-state design · User stories
 
-> **In one line:** I mapped how a car finance application moves from a dealership to Angle Finance, found that remote customers struggling to send documents was the costliest problem, and designed a lender-owned Document Hub that catches problems at the moment of upload, specified as six user stories with testable acceptance criteria.
+> I mapped how a car finance application moves from a dealership to Angle Finance, found that remote customers struggling to send documents was the costliest problem, and designed a lender-owned Document Hub that catches problems at the moment of upload, specified as six user stories with testable acceptance criteria.
 
 ---
 
