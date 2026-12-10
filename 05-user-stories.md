@@ -16,6 +16,7 @@
 | US3 | Told straight away if a document can't be accepted | Must |
 | US4 | BM sees document progress in one place | Must |
 | US5 | Checklist built for a business customer with a trust | Should |
+| US6 | Key people read from the trust deed automatically, confirmed by the BM | Could |
 
 ---
 
@@ -66,6 +67,18 @@
 - **AC3:** **Given** the trust has a company as trustee, **when** the checklist is created, **then** it requests a driver's licence and personal details for each director.
 - **AC4:** **Given** a director's licence has been accepted, **when** I view the checklist, **then** that director is shown as complete, separately from the others.
 
+### US6. Key people read from the trust deed automatically
+**As a** Business Manager
+**I want** the trust deed to be read automatically to identify the trustee, directors and beneficiaries
+**so that** I don't miss anyone I need documents from, without reading a long legal document line by line.
+
+- **AC1:** **Given** a trust deed has been uploaded, **when** it has been read, **then** I see a suggested list of the trustee, any directors of a corporate trustee, and named beneficiaries, each with the page it was found on.
+- **AC2:** **Given** a suggested list is shown, **when** I have not yet confirmed it, **then** the customer's checklist is not changed.
+- **AC3:** **Given** I've reviewed the suggested list, **when** I confirm, correct or remove people, **then** the checklist adds document requests only for the people I confirmed.
+- **AC4:** **Given** part of the trust deed couldn't be read clearly, **when** the suggested list is shown, **then** I'm told which pages need a manual check.
+
+*Design note:* this would likely use AI document reading. The BM always confirms the result before it affects the application (a human in the loop), because a missed or wrong beneficiary has compliance consequences. Feasibility is an assumption (A6 in the decision log).
+
 ---
 
 ## Non-functional requirements
@@ -75,6 +88,7 @@
 | NFR2 | **Accessibility:** meets WCAG 2.1 AA, with large text, simple language and screen-reader support | Older and less tech-savvy customers (P9) |
 | NFR3 | **Privacy and security:** documents encrypted in transit and at rest; handled in line with the Privacy Act 1988 | Personal and financial documents |
 | NFR4 | **Mobile first:** works on iPhone and Android phone cameras, converting photo formats automatically | E2: unreadable phone formats |
+| NFR6 | **Human oversight:** any automatically extracted information is shown as a suggestion and confirmed by a person before it changes the application | Responsible lending and KYC accuracy (US6) |
 | NFR5 | **Speed:** check results shown within a few seconds of upload | "Catch it straight away" principle |
 
 ## Backlog for later phases

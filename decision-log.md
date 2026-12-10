@@ -20,6 +20,7 @@ A running record of choices made during the analysis and why, plus assumptions t
 | A3 | Angle Credit and Settlements internal steps shown as single tasks; actual internal workflow unknown | Interview Angle staff |
 | A4 | Customers will trust a hub reached by typing Angle's address and a code from their BM | Usability testing with older customers |
 | A5 | Automated checks (blur, glare, document type) are technically feasible at acceptable accuracy | Technical spike with Angle IT |
+| A6 | AI document reading can reliably identify trustees, directors and beneficiaries from a trust deed | Test on a sample of real (de-identified) trust deeds with Angle's credit team |
 
 ## Parking lot (ideas to revisit in Stages 3–4)
 - Customer document upload portal with a checklist and file-format check (raised by author, Stage 1)
