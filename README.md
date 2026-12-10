@@ -1,6 +1,6 @@
 # Redesigning Remote Document Collection for Dealer-Submitted Car Finance
 
-**A business analysis case study by Stacy** · Process mapping · Pain point analysis · Future-state design · User stories
+**A business analysis case study by Stacy** · Process mapping · Pain point analysis · Future-state design · User stories · Data modelling
 
 > I mapped how a car finance application moves from a dealership to Angle Finance, found that remote customers struggling to send documents was the costliest problem, and designed a lender-owned Document Hub that catches problems at the moment of upload, specified as six user stories with testable acceptance criteria.
 
@@ -14,7 +14,7 @@
 | **Scope** | From "customer wants finance" to "Angle accepts settlement" |
 | **Problem found** | Remote customers, especially older or less tech-savvy ones, struggle to send usable documents. Problems are only found when the BM opens the email, causing days of chasing and lost deals |
 | **Recommendation** | An Angle-owned Document Hub with a personalised checklist, instant checks on upload, scam-safe access, and assisted mode |
-| **Deliverables** | Scope and stakeholders, current-state BPMN swimlane with exception paths, scored pain point register with 5 Whys, options analysis, future-state swimlane, 6 user stories with Given/When/Then, NFRs, decision and assumption log |
+| **Deliverables** | Scope and stakeholders, current-state BPMN swimlane with exception paths, scored pain point register with 5 Whys, options analysis, future-state swimlane, 6 user stories with Given/When/Then, NFRs, ERD with example SQL, decision and assumption log |
 
 ---
 
@@ -60,6 +60,11 @@ One epic and six prioritised user stories (MoSCoW), each with Given/When/Then ac
 
 → [All user stories and NFRs](05-user-stories.md)
 
+## 5. Data model
+A logical ERD for the Document Hub (10 entities), showing how personalised checklists, retries and check results are stored, plus example SQL to report the success measures.
+
+→ [ERD and example queries](05b-data-model.md)
+
 ## How I measured success
 Time from document request to complete pack · % of uploads passing checks first time · BM chase contacts per deal · deals lost after approval due to documents · assisted-mode use by age group.
 
@@ -73,6 +78,7 @@ Time from document request to complete pack · % of uploads passing checks first
 | 3 | Waste categories, frequency × impact scoring, affinity grouping, 5 Whys | [Pain point analysis](03-pain-point-analysis.md) |
 | 4 | Problem statement, options analysis, future-state design | [Future state](04-future-state.md) |
 | 5 | User stories, INVEST, Given/When/Then, MoSCoW, NFRs | [User stories](05-user-stories.md) |
+| 5b | Entity relationship modelling, SQL | [Data model](05b-data-model.md) |
 | — | Decision and assumption log | [Decision log](decision-log.md) |
 
 ## Limitations and next steps
