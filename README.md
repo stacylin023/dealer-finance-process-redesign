@@ -11,7 +11,7 @@ A business analysis portfolio project by Stacy. It maps how a dealer-submitted c
 | 2 | [Current-state swimlane map](02-current-state-map.md) | Done |
 | 3 | [Pain point analysis](03-pain-point-analysis.md) | Done |
 | 4 | [Future-state design](04-future-state.md) | Done |
-| 5 | User stories and acceptance criteria | In progress |
+| 5 | [User stories and acceptance criteria](05-user-stories.md) | Draft, under review |
 | — | [Decision and assumption log](decision-log.md) | Ongoing |
 
 ## Skills demonstrated
