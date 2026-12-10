@@ -4,7 +4,7 @@
 Set the boundaries of the process before mapping it.
 
 ## Process boundaries
-- **Start event:** Customer agrees to finance the vehicle.
+- **Start event:** Customer wants finance (salesperson identifies this and hands over to the Business Manager). *Revised from "customer agrees to finance" in Stage 2, see D4.*
 - **End event:** Angle Finance accepts the settlement documents.
 - **Out of scope:** Payout of funds to the dealership after settlement is accepted; vehicle sale negotiation before the customer chooses finance; external (non-Angle) lenders.
 
