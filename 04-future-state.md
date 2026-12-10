@@ -1,6 +1,6 @@
 # Stage 4: Future State
 
-> **Status:** Draft for review. Proposed design by the author; it has not been built or tested with Angle Finance.
+> **Status:** Reviewed by the author (subject-matter expert). Proposed design; it has not been built or tested with Angle Finance.
 
 ## 1. Problem statement
 > **The problem of** remote customers, especially older or less tech-savvy ones, struggling to send documents and complete e-signing (such as payslips, ID and the privacy consent)
@@ -21,7 +21,7 @@ Addresses theme **T1** (pain points P5 and P9) and its root cause from [Stage 3]
 | # | Decision | Reason |
 |---|---|---|
 | FD1 | **Angle Finance owns the hub** | Documents end up with Angle anyway; one build works across every dealer; improves the dealer experience, so BMs keep choosing Angle; easier to secure than email |
-| FD2 | **No clickable link by default.** The BM tells the customer, by phone or in person, to type Angle's web address and enter a reference number and one-time code | Many older customers have been taught not to click links after high-profile data breaches and scams. A code heard from a person they know builds trust. *(Draft: author to confirm.)* |
+| FD2 | **No clickable link by default.** The BM tells the customer, by phone or in person, to type Angle's web address and enter a reference number and one-time code | Many older customers have been taught not to click links after high-profile data breaches and scams. A code heard from a person they know builds trust. A secure individual code typed into an address they recognise is more trustworthy than a link from someone they have never met. *(Confirmed by author.)* |
 | FD3 | **Assisted mode.** If a customer fails a check twice, the BM is alerted and can call them, seeing the same live checklist | Keeps help human for customers who need it, without asking them to come in |
 | FD4 | **Keep what works.** The Excel serviceability calculator and direct access to Angle's credit team are unchanged | Both meet real needs (Stage 3 notes on P1 and E1) |
 
@@ -37,7 +37,19 @@ The guiding principle: **every problem is shown to the customer at the moment of
 | All pages present (multi-page documents) | "This looks like page 1 of 2. Please add page 2." |
 | Right document type (e.g. a payslip, not a bank statement) | "This doesn't look like a payslip. Please upload your latest payslip." |
 | Document is recent enough (e.g. payslip date) | "This payslip is older than 30 days. Please upload your most recent one." *(assumed rule)* |
+| Proof of address is in date, and is an accepted type (a list is shown, e.g. licence with updated address sticker, current rental agreement or slip, recent utility bill) | "This document is more than 3 months old. Here's a list of documents we can accept." *(age limit assumed)* |
+| Bank statements are downloaded directly from the bank (original PDF, not a photo or screenshot), clear and complete | "Please download your statement from your bank's app or website and upload the PDF, rather than a photo." |
 | Name matches the application | "The name on this document doesn't match the application. Call your Business Manager if this is correct." |
+
+### Personalised checklist
+The checklist is built from the customer's profile, because required documents differ by scenario. Examples of factors:
+- **Customer type:** personal vs business, and for business the structure (sole trader, company, trust, partnership)
+- **Income type:** full-time PAYG, casual, self-employed, government or carer income
+- **Asset-backed vs non-asset-backed** (e.g. homeowner or not)
+- **Credit history with Angle:** financed before vs first-time customer
+- **Residency:** citizen or visa holder (visa details and length of employment)
+
+*Assumption:* the exact document rules for each scenario come from Angle's credit policy and would be configured by Angle.
 
 ## 5. Future-state process map
 ![Future-state swimlane map](diagrams/future-state-swimlane.png)
