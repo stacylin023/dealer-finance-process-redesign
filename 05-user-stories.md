@@ -88,8 +88,8 @@
 | NFR2 | **Accessibility:** meets WCAG 2.1 AA, with large text, simple language and screen-reader support | Older and less tech-savvy customers (P9) |
 | NFR3 | **Privacy and security:** documents encrypted in transit and at rest; handled in line with the Privacy Act 1988 | Personal and financial documents |
 | NFR4 | **Mobile first:** works on iPhone and Android phone cameras, converting photo formats automatically | E2: unreadable phone formats |
-| NFR6 | **Human oversight:** any automatically extracted information is shown as a suggestion and confirmed by a person before it changes the application | Responsible lending and KYC accuracy (US6) |
 | NFR5 | **Speed:** check results shown within a few seconds of upload | "Catch it straight away" principle |
+| NFR6 | **Human oversight:** any automatically extracted information is shown as a suggestion and confirmed by a person before it changes the application | Responsible lending and KYC accuracy (US6) |
 
 ## Backlog for later phases
 - **Settlement pack checks:** *As a Business Manager, I want the settlement pack checked for missing pages and mismatched signatures before the customer takes delivery, so that I never have to call a happy customer back to fix paperwork.* (from P7, P8; author's Story 2 draft)
