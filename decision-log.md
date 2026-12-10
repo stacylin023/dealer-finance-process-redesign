@@ -7,8 +7,8 @@ A running record of choices made during the analysis and why, plus assumptions t
 |---|---|---|---|
 | D1 | 2026-12-10 | Lender is Angle Finance (independent Australian lender) | Author's direct experience with it as the dealership's in-house finance |
 | D2 | 2026-12-10 | Scope runs from "customer agrees to finance" to "Angle accepts settlement" | Covers everything the dealership Business Manager touches; payout is outside the author's experience |
-| D4 | 2026-12-10 | Start event moved earlier, to "customer wants finance" (Sales lane) | Mapping showed the salesperson handover and serviceability check happen before the customer agrees to finance, and they shape the application |
 | D3 | 2026-12-10 | Systems shown as notes on tasks, not separate lanes | Keeps the map readable; lanes represent people/teams |
+| D4 | 2026-12-10 | Start event moved earlier, to "customer wants finance" (Sales lane) | Mapping showed the salesperson handover and serviceability check happen before the customer agrees to finance, and they shape the application |
 
 ## Assumptions
 | # | Assumption | How it could be validated |
