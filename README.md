@@ -10,7 +10,7 @@
 | | |
 |---|---|
 | **Domain** | Australian dealership finance (F&I): dealer-submitted applications to Angle Finance, an independent lender |
-| **My perspective** | Former dealership Business Manager (F&I) and insurance intermediary. The current state draws on my own experience, 2024–25 |
+| **My perspective** | Former dealership Business Manager (F&I) and insurance intermediary. The current state draws on my own experience, 2022–26 |
 | **Scope** | From "customer wants finance" to "Angle accepts settlement" |
 | **Problem found** | Remote customers, especially older or less tech-savvy ones, struggle to send usable documents. Problems are only found when the BM opens the email, causing days of chasing and lost deals |
 | **Recommendation** | An Angle-owned Document Hub with a personalised checklist, instant checks on upload, scam-safe access, and assisted mode |
